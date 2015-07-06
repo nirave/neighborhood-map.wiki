@@ -1,6 +1,6 @@
 ## About
 
-This website optimization repository is the fifth project of the Udacity's Front-End Web Developer Nanodegree program.
+This is the fifth project of the Udacity's Front-End Web Developer Nanodegree program.
 
 The purpose of this project was to create a neighborhood map with relevant makers and information using Google Maps API and Wikipedia API, along with Knockout.js as the MVVM.
 
